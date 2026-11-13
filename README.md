@@ -1,6 +1,6 @@
 # Veda
 
-https://github.com/user-attachments/assets/273fe4c0-75a8-4b37-9843-b8f7cbc2a821
+https://github.com/user-attachments/assets/61b4daba-476e-4fbc-82e9-fc28f340fe24
 
 Veda is an AI study assistant: you record a lecture, and it writes the study notes, places your slides in them, and
 changes them when you ask in the chat.
